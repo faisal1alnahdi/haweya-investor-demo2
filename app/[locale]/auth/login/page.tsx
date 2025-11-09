@@ -1,0 +1,1 @@
+import PhoneAuth from '@/components/PhoneAuth';import {Locale} from '@/i18n/config';import {getMessages} from '@/i18n/getMessages';export default async function Login({params}:{params:{locale:Locale}}){const m=await getMessages(params.locale);return (<div><h1>{m.login_title as string}</h1><PhoneAuth locale={params.locale}/></div>);}
